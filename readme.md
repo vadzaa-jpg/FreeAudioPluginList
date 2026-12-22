@@ -269,7 +269,7 @@ _“In each of my effects there is a special technical design, workflow or conce
 
 [AU, VST3 and AAX for Mac; VST3 and AAX for Windows]
 
-Free plugins, no demo or time limit. The download opens after you leave an email address.
+Free plugins, full versions, no demo or time limit, no email needed. Version 1.0.5 adds a high contrast panel for low vision. Frequency response checked against a circuit simulation; code written with AI coding tools.
 
 - [VD Tube EQ](https://vd-audio-plugins.com/?src=fapl#download) - Circuit model of a classic 1950s passive tube program EQ: low shelf with boost and cut usable together on the same frequency, high peak with bandwidth, high-cut shelf, tube make-up stage and transformers.
 - [VD Mid Tube EQ](https://vd-audio-plugins.com/?src=fapl#download) - Three-band passive tube midrange EQ: low peak 200 Hz-1 kHz, dip 200 Hz-7 kHz, high peak 1.5-5 kHz.
