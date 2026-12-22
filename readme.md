@@ -271,8 +271,8 @@ _“In each of my effects there is a special technical design, workflow or conce
 
 Free plugins, no demo or time limit. The download opens after you leave an email address.
 
-- [VD Tube EQ](https://vd-audio-plugins.netlify.app/?src=fapl#free) - Circuit model of a classic 1950s passive tube program EQ: low shelf with boost and cut usable together on the same frequency, high peak with bandwidth, high-cut shelf, tube make-up stage and transformers.
-- [VD Mid Tube EQ](https://vd-audio-plugins.netlify.app/?src=fapl#free) - Three-band passive tube midrange EQ: low peak 200 Hz-1 kHz, dip 200 Hz-7 kHz, high peak 1.5-5 kHz.
+- [VD Tube EQ](https://vd-audio-plugins.com/?src=fapl#download) - Circuit model of a classic 1950s passive tube program EQ: low shelf with boost and cut usable together on the same frequency, high peak with bandwidth, high-cut shelf, tube make-up stage and transformers.
+- [VD Mid Tube EQ](https://vd-audio-plugins.com/?src=fapl#download) - Three-band passive tube midrange EQ: low peak 200 Hz-1 kHz, dip 200 Hz-7 kHz, high peak 1.5-5 kHz.
 
 ## VladG
 
